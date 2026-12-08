@@ -170,19 +170,34 @@
     <div class="work">
       <h3>Generative Pre-trained Transformer Model-Based Text Generation</h3>
       <p class="meta">Undergraduate thesis · North South University · 2022</p>
-      <p>I fine-tuned GPT-Neo-125M and GPT-Neo-1.3B on New York Times articles to generate news-style text, and compared
-        greedy decoding, beam search and top-k sampling. The larger model with top-k sampling produced the most natural text
-        and scored highest on BLEU and ROUGE, while greedy and narrow beam search tended to repeat themselves. This project
-        made me curious about a harder question: how do we judge whether generated text is actually <i>good</i>?</p>
+      <p>This thesis taught a machine to write the news. Two GPT-Neo language models were used: the smaller GPT-Neo-125M and
+        the larger GPT-Neo-1.3B. Both were fine-tuned on New York Times articles so they could learn the style of real news,
+        and then they were given a few keywords and asked to write a story around them.</p>
+      <p>Each model was tested with three ways of choosing its next word: <b>greedy decoding</b>, which always picks the
+        single most likely word; <b>beam search</b>, which keeps a few likely sentences in mind and chooses the best one; and
+        <b>top-k sampling</b>, which picks at random from the three most likely words. The generated stories were then compared
+        with real articles using the BLEU and ROUGE scores.</p>
+      <p>The results were clear. When a model always picked the safest word, its writing went in circles and repeated the
+        same lines. When it was given a little freedom to choose among the three most likely words, the writing came alive. The
+        larger model with this freedom wrote the most natural, news-like stories and earned the highest BLEU and ROUGE
+        scores. Size helped, but the way a model chooses its words mattered just as much. The work also showed that scores
+        alone cannot fully tell good writing from bad, which is why evaluating language models is now a central interest.</p>
       <p class="links"><a href="https://github.com/nuzhat77r/GPT-Neo-Text-Generator">code</a></p>
     </div>
 
     <div class="work">
       <h3>Machine Learning for Urban Data</h3>
       <p class="meta">Independent project</p>
-      <p>I forecast hourly bike-sharing demand with LightGBM (R² 0.903), and segmented building footprints in aerial images
-        with a U-Net using a ResNet34 encoder. I tested the segmentation model on a city it had never seen, where it reached an
-        IoU of 0.686. The gap between cities is the kind of real-world problem I would like to study further.</p>
+      <p>Every city has a rhythm, and this project tried to read it from data. Two problems were taken on: predicting how
+        many people would ride shared bikes each hour, and finding buildings in photos taken from the sky.</p>
+      <p>For the bikes, a <b>LightGBM</b> model, a fast tree-based machine learning method, was trained on past hourly rental
+        records to forecast future demand. For the buildings, a <b>U-Net</b>, a neural network built for marking objects in
+        images pixel by pixel, was used with a <b>ResNet34</b> encoder to learn what rooftops look like from above. It was
+        trained on aerial images and then tested on a city it had never seen.</p>
+      <p>The bike model learned the city's daily pulse, from the morning rush to quiet nights, and its forecasts closely
+        matched real demand (R² 0.903). The building model learned to outline rooftops, and in the city it had never
+        visited, it still outlined the buildings well (IoU 0.686), though not perfectly.
+        A model that works in one city and stays reliable in another is the real-world challenge this project points to.</p>
       <p class="links"><a href="https://github.com/nuzhat77r/urban-data-science-ml-projects">code</a></p>
     </div>
   </section>
