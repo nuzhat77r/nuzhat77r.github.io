@@ -170,34 +170,21 @@
     <div class="work">
       <h3>Generative Pre-trained Transformer Model-Based Text Generation</h3>
       <p class="meta">Undergraduate thesis · North South University · 2022</p>
-      <p>This thesis taught a machine to write the news. Two GPT-Neo language models were used: the smaller GPT-Neo-125M and
-        the larger GPT-Neo-1.3B. Both were fine-tuned on New York Times articles so they could learn the style of real news,
-        and then they were given a few keywords and asked to write a story around them.</p>
-      <p>Each model was tested with three ways of choosing its next word: <b>greedy decoding</b>, which always picks the
-        single most likely word; <b>beam search</b>, which keeps a few likely sentences in mind and chooses the best one; and
-        <b>top-k sampling</b>, which picks at random from the three most likely words. The generated stories were then compared
-        with real articles using the BLEU and ROUGE scores.</p>
-      <p>The results were clear. When a model always picked the safest word, its writing went in circles and repeated the
-        same lines. When it was given a little freedom to choose among the three most likely words, the writing came alive. The
-        larger model with this freedom wrote the most natural, news-like stories and earned the highest BLEU and ROUGE
-        scores. Size helped, but the way a model chooses its words mattered just as much. The work also showed that scores
-        alone cannot fully tell good writing from bad, which is why evaluating language models is now a central interest.</p>
+      <p>This thesis taught a machine to write the news. <b>GPT-Neo-125M</b> and <b>GPT-Neo-1.3B</b> were fine-tuned on
+        New York Times articles, then given a few keywords to write a story around. Three ways of choosing the next word
+        were compared: greedy decoding, beam search and top-k sampling from the three most likely words.</p>
+      <p>Always picking the safest word made the writing repeat itself. With a little freedom, the writing came alive: the
+        larger model with top-k sampling wrote the most natural stories and scored highest on BLEU and ROUGE.</p>
       <p class="links"><a href="https://github.com/nuzhat77r/GPT-Neo-Text-Generator">code</a></p>
     </div>
 
     <div class="work">
       <h3>Machine Learning for Urban Data</h3>
       <p class="meta">Independent project</p>
-      <p>Every city has a rhythm, and this project tried to read it from data. Two problems were taken on: predicting how
-        many people would ride shared bikes each hour, and finding buildings in photos taken from the sky.</p>
-      <p>For the bikes, a <b>LightGBM</b> model, a fast tree-based machine learning method, was trained on past hourly rental
-        records to forecast future demand. For the buildings, a <b>U-Net</b>, a neural network built for marking objects in
-        images pixel by pixel, was used with a <b>ResNet34</b> encoder to learn what rooftops look like from above. It was
-        trained on aerial images and then tested on a city it had never seen.</p>
-      <p>The bike model learned the city's daily pulse, from the morning rush to quiet nights, and its forecasts closely
-        matched real demand (R² 0.903). The building model learned to outline rooftops, and in the city it had never
-        visited, it still outlined the buildings well (IoU 0.686), though not perfectly.
-        A model that works in one city and stays reliable in another is the real-world challenge this project points to.</p>
+      <p>Every city has a rhythm, and this project tried to read it from data. A <b>LightGBM</b> model learned hourly
+        bike-sharing demand, and a <b>U-Net</b> with a <b>ResNet34</b> encoder learned to outline buildings in aerial images.</p>
+      <p>The bike forecasts closely matched real demand (R² 0.903). The building model, tested on a city it had never seen,
+        still outlined most rooftops well (IoU 0.686), showing how hard it is for a model to stay reliable in a new place.</p>
       <p class="links"><a href="https://github.com/nuzhat77r/urban-data-science-ml-projects">code</a></p>
     </div>
   </section>
@@ -218,7 +205,7 @@
   <section id="education">
     <h2>Education</h2>
     <div class="job">
-      <div class="co"><span class="cname">North South University</span><span class="cmeta">Dhaka, Bangladesh · Graduated Aug 2022</span></div>
+      <div class="co"><span class="cname">North South University</span><span class="cmeta">Dhaka, Bangladesh · 2018 – 2022</span></div>
       <div class="role-item">
         <div class="rhead"><b>B.Sc. in Computer Science and Engineering</b><span>Dept. of Electrical &amp; Computer Engineering</span></div>
         <p>Thesis: <i>Generative Pre-trained Transformer Model-Based Text Generation</i></p>
